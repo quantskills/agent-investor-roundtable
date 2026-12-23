@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # 量化大富翁 · A2A 投顾委员会
 
 一个以 PandaData 数据接口驱动的 A 股量化分析系统，采用 Agent-to-Agent（A2A）架构：
@@ -112,3 +114,14 @@ FastAPI (app/main.py)
   就绪后自动打开浏览器；再点一次不会重复启动。
 - 日志文件：`logs/server.log`（服务日志）。
 - 停止服务：双击桌面“停止量化大富翁”快捷方式。
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：A-share financial statements and market metadata retrieved via user-configured PandaData API credentials and LLM endpoints.
+- **核心假设**：Reported financial data is accurate as of retrieval date and classic value/growth heuristics provide informative comparative viewpoints.
+- **关键参数**：API credentials, model selection, deliberation rounds, and framework scoring weights configured via environment variables and `app/config.py`.
+- **适用限制**：Outputs depend on external PandaData availability and LLM reasoning quality; agent debates are analytical synthesis rather than audited financial ratings.
+- **风险边界**：Intended strictly for research exploration and educational comparison of investing frameworks; never treat simulated committee resolutions as trade instructions.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **易斋** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
